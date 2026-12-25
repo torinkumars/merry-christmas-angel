@@ -1,0 +1,254 @@
+[
+  {
+    "id": "strip-b",
+    "kind": "strip",
+    "date": "2026-11-28",
+    "width": 1013,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "keeping this one forever"
+  },
+  {
+    "id": "p0930",
+    "kind": "photo",
+    "date": "2026-09-30",
+    "width": 1355,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "that face. no further questions 😗"
+  },
+  {
+    "id": "p1011",
+    "kind": "photo",
+    "date": "2026-10-11",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "me hiding, you shining ☀️"
+  },
+  {
+    "id": "p1112",
+    "kind": "photo",
+    "date": "2026-11-12",
+    "width": 1355,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "caught you mid-bite 🍦"
+  },
+  {
+    "id": "p1114",
+    "kind": "photo",
+    "date": "2026-11-14",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "bus stand dramas 🚏"
+  },
+  {
+    "id": "p1117",
+    "kind": "photo",
+    "date": "2026-11-17",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "Cutie with a softie 🍦"
+  },
+  {
+    "id": "p1125",
+    "kind": "photo",
+    "date": "2026-11-25",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "you vs. my camera: 1–0 ✋"
+  },
+  {
+    "id": "p1128a",
+    "kind": "photo",
+    "date": "2026-11-28",
+    "width": 1800,
+    "height": 1015,
+    "orientation": "landscape",
+    "caption": "auto rides & big eyes 🛺"
+  },
+  {
+    "id": "p1128b",
+    "kind": "photo",
+    "date": "2026-11-28",
+    "width": 1355,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "eating again? always 🤭"
+  },
+  {
+    "id": "p1128c",
+    "kind": "photo",
+    "date": "2026-11-28",
+    "width": 1355,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "another snack, another smile"
+  },
+  {
+    "id": "p1128d",
+    "kind": "photo",
+    "date": "2026-11-28",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "found 3 cute toys and 1 cuter human 🧸"
+  },
+  {
+    "id": "strip-a",
+    "kind": "strip",
+    "date": "2026-11-28",
+    "width": 1355,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "4 frames, 1 favourite person 🎞️"
+  },
+  {
+    "id": "p1205",
+    "kind": "photo",
+    "date": "2026-12-05",
+    "width": 1015,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "window seat, your seat, my seat 🚌"
+  },
+  {
+    "id": "call-0905",
+    "kind": "call",
+    "date": "2026-09-05",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "the flower call 🌺"
+  },
+  {
+    "id": "call-0905b",
+    "kind": "call",
+    "date": "2026-09-05",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "a heart, just for me 🤍"
+  },
+  {
+    "id": "call-0905c",
+    "kind": "call",
+    "date": "2026-09-05",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "8 seconds later: shy mode 🙈"
+  },
+  {
+    "id": "call-0920",
+    "kind": "call",
+    "date": "2026-09-20",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "outfit check on call 👗"
+  },
+  {
+    "id": "call-1007",
+    "kind": "call",
+    "date": "2026-10-07",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "the cutest silly face 😛"
+  },
+  {
+    "id": "call-1029",
+    "kind": "call",
+    "date": "2026-10-29",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "hours of talking, as usual ☎️"
+  },
+  {
+    "id": "call-1207",
+    "kind": "call",
+    "date": "2026-12-07",
+    "width": 888,
+    "height": 1800,
+    "orientation": "portrait",
+    "caption": "still calling, still smiling 📱"
+  },
+  {
+    "id": "church-call1",
+    "kind": "church-call",
+    "date": "2026-12-25",
+    "width": 702,
+    "height": 1424,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-call2",
+    "kind": "church-call",
+    "date": "2026-12-25",
+    "width": 702,
+    "height": 1424,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-call3",
+    "kind": "church-call",
+    "date": "2026-12-25",
+    "width": 702,
+    "height": 1424,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-call4",
+    "kind": "church-call",
+    "date": "2026-12-25",
+    "width": 702,
+    "height": 1424,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-call5",
+    "kind": "church-call",
+    "date": "2026-12-25",
+    "width": 702,
+    "height": 1424,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-her",
+    "kind": "church",
+    "date": "2026-12-25",
+    "width": 1204,
+    "height": 1600,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "church-him",
+    "kind": "church",
+    "date": "2026-12-25",
+    "width": 901,
+    "height": 1600,
+    "orientation": "portrait",
+    "caption": ""
+  },
+  {
+    "id": "story-us",
+    "kind": "story",
+    "date": "2026-12-25",
+    "width": 721,
+    "height": 1280,
+    "orientation": "portrait",
+    "caption": "and this is us, for real 💞"
+  }
+]

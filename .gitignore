@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+test-results/
+playwright-report/
+/images/
+i/
+*.log
+
+# not part of the website (kept locally only)
+/art/
+/qa/
+/reference/
+*.mp4
+/.agents/
+/skills-lock.json
+/CHRISTMAS_SURPRISE_PLAN.md
+/CARTOON_PROMPTS_GIFT3.md
+/css/
+/js/
+/assets/
