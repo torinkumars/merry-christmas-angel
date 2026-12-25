@@ -290,11 +290,7 @@ export function sceneEnter(id, root, { go, art }) {
   }
 
   if (id === 'finale') {
-    const couple = $('.couple-art');
-    const mascots = root.querySelectorAll('.finale-mascot');
-    gsap.from(couple, { x: 260, rotation: 12, opacity: 0, duration: 1, delay: 0.4, ease: 'back.out(1.4)' });
-    gsap.from(mascots, { y: 140, opacity: 0, duration: 0.8, stagger: 0.2, delay: 0.9, ease: 'back.out(1.8)' });
-    mascots.forEach((m, k) => gsap.to(m, { y: -12, yoyo: true, repeat: -1, duration: 0.5 + k * 0.15, delay: 2 + k * 0.3, ease: 'sine.inOut' }));
+    // the cartoon parade (fx/parade.js) slides itself in
     gsap.to($('.heart'), { scale: 1.25, yoyo: true, repeat: -1, duration: 0.45, ease: 'sine.inOut' });
     floatHearts(root, 12);
     setTimeout(() => burst(null, 'snow', 70), 1800);
